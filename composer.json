@@ -1,0 +1,57 @@
+{
+    "name": "hitechcloud/ai-shield-laravel",
+    "description": "Laravel integration for the HiTechCloud AI Shield SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "ai-shield", "laravel", "sdk"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-ai-shield-laravel/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-ai-shield-laravel",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "repositories": [
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-ai-shield-sdk"},
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "hitechcloud/ai-shield-sdk": "^0.1",
+        "hitechcloud/laravel-core": "^0.1",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\AiShield\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\AiShield\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\AiShield\\AiShieldServiceProvider"
+            ],
+            "aliases": {
+                "HiTechCloudAiShield": "HiTechCloud\\Laravel\\AiShield\\Facades\\AiShield"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
